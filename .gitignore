@@ -1,0 +1,30 @@
+# Bağımlılıklar
+node_modules/
+**/node_modules/
+
+# Python sanal ortam (Robot Framework)
+venv/
+**/venv/
+__pycache__/
+
+# Test çıktıları / raporlar
+results/
+**/results/
+playwright-report/
+test-results/
+cypress/reports/
+cypress/screenshots/
+cypress/videos/
+
+# Katalon koşum çıktıları
+04-katalon/Reports/
+04-katalon/bin/
+04-katalon/Libs/
+04-katalon/.svn/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

@@ -1,0 +1,8 @@
+# Katalon üretilen/lokal klasörler
+Reports/
+Libs/
+bin/
+.classpath
+.project
+settings/
+*.log

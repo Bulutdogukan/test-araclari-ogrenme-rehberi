@@ -1,0 +1,2 @@
+Robot Framework dosya yukleme testi icin ornek dosya.
+the-internet.herokuapp.com/upload sayfasinda yuklenir.
